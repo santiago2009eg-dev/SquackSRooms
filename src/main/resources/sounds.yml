@@ -1,0 +1,12 @@
+# Usa claves de sonido de Minecraft (ej. entity.player.levelup)
+events:
+  enter:       { enabled: true, sound: entity.enderman.teleport, volume: 1.0, pitch: 1.0 }
+  team-select: { enabled: true, sound: ui.button.click, volume: 1.0, pitch: 1.2 }
+  team-full:   { enabled: true, sound: entity.player.levelup, volume: 1.0, pitch: 1.0 }
+  cage-close:  { enabled: true, sound: block.iron_door.close, volume: 1.0, pitch: 0.8 }
+  cage-open:   { enabled: true, sound: block.iron_door.open, volume: 1.0, pitch: 0.8 }
+  fight-start: { enabled: true, sound: entity.ender_dragon.growl, volume: 0.8, pitch: 1.0 }
+  victory:     { enabled: true, sound: ui.toast.challenge_complete, volume: 1.0, pitch: 1.0 }
+  defeat:      { enabled: true, sound: entity.villager.no, volume: 1.0, pitch: 0.8 }
+  room-close:  { enabled: true, sound: block.anvil.land, volume: 0.8, pitch: 1.0 }
+  countdown:   { enabled: true, sound: block.note_block.pling, volume: 1.0, pitch: 1.0 }

@@ -1,0 +1,15 @@
+defaults:
+  wall-material: IRON_BARS
+  roof-material: IRON_BARS
+  division-material: GLASS
+  division-enabled: true
+  include-floor: false
+release-mode: OPEN        # OPEN = solo se abre | CENTER = ademas teletransporta al centro
+animation:
+  enabled: true
+  blocks-per-tick: 16
+  particles: true
+  particle: CRIT
+# Region de cada jaula (se rellena con /sqrooms setcage). Opcional por room:
+#   cages.<room>.wall-material / roof-material / division-material
+cages: {}

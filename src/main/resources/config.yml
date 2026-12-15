@@ -1,0 +1,31 @@
+# SquackSRooms - SquackS Studio
+modes:
+  ONE:   { enabled: true }   # 1vs1 (solo por /retar)
+  TWO:   { enabled: true }   # 2vs2
+  THREE: { enabled: true }   # 3vs3
+  FOUR:  { enabled: true }   # 4vs4
+
+timers:
+  challenge-expire: 30       # segundos para aceptar un reto
+  duel-countdown: 5          # cuenta regresiva 1vs1
+  prep-time: 10              # cuenta regresiva con la jaula cerrada (equipos)
+  end-delay: 5               # segundos entre la victoria y la teletransportacion
+  pvp-tag: 15                # segundos que dura el estado "en combate"
+  pvp-cooldown: 5            # espera extra tras terminar el PvP
+  title-countdown-from: 5    # desde que segundo se muestra el titulo de cuenta
+
+zones:
+  out-of-bounds: TELEPORT_CENTER   # TELEPORT_CENTER | BLOCK | DAMAGE | ELIMINATE
+  damage-amount: 2.0
+
+protection:
+  block-modify: false              # permitir romper/colocar bloques dentro de una partida
+  allowed-commands: [sqrooms, sqr, retar, reto]
+
+match:
+  spectate-eliminated: true
+  heal-on-start: true
+  restore-heal: true
+  clear-effects-on-finish: true
+  allow-leave-during-fight: true
+  return-to: ORIGIN                # ORIGIN (donde estaba) | EXIT (salida de la room)

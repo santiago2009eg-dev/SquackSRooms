@@ -1,0 +1,4 @@
+enabled: true
+mode: ALL                 # ALL | POSITIVE | NEGATIVE | SPECIFIC
+remove-during-match: false  # tambien bloquea efectos aplicados durante el combate
+specific: []              # usado con mode SPECIFIC, ej: [SPEED, INCREASE_DAMAGE]

@@ -1,0 +1,44 @@
+# type: PARTICLE | CIRCLE | LIGHTNING | EXPLOSION
+# location: PLAYER (cada jugador implicado) | CENTER | CAGE | LOBBY | RED_SPAWN | BLUE_SPAWN
+# count, spread, speed, radius, height, intensity (multiplicador), duration (ticks, 0 = una vez), frequency (ticks)
+# Con 'particle' puedes usar cualquier particula sin datos extra: FLAME, CLOUD, END_ROD, CRIT, LAVA, PORTAL, SOUL_FIRE_FLAME...
+effects:
+  enter:
+    enabled: true
+    parts:
+      - { type: PARTICLE, particle: CLOUD, count: 25, spread: 0.4, speed: 0.02, location: PLAYER, height: 1.0 }
+  team-select:
+    enabled: true
+    parts:
+      - { type: CIRCLE, particle: FLAME, radius: 1.0, count: 24, duration: 20, frequency: 4, location: PLAYER, height: 0.2 }
+  team-full:
+    enabled: true
+    parts:
+      - { type: PARTICLE, particle: END_ROD, count: 40, spread: 0.6, speed: 0.05, location: PLAYER, height: 1.2 }
+  room-close:
+    enabled: true
+    parts:
+      - { type: CIRCLE, particle: PORTAL, radius: 2.5, count: 40, duration: 40, frequency: 4, location: LOBBY, height: 0.5 }
+  cage-close:
+    enabled: true
+    parts:
+      - { type: CIRCLE, particle: CRIT, radius: 4.0, count: 48, duration: 20, frequency: 5, location: CAGE, height: 0.5 }
+  cage-open:
+    enabled: true
+    parts:
+      - { type: EXPLOSION, location: CAGE, height: 1.0 }
+      - { type: PARTICLE, particle: CLOUD, count: 80, spread: 2.0, speed: 0.1, location: CAGE, height: 1.5 }
+  fight-start:
+    enabled: true
+    parts:
+      - { type: LIGHTNING, location: CENTER }
+      - { type: CIRCLE, particle: FLAME, radius: 3.0, count: 40, location: CENTER, height: 0.3 }
+  victory:
+    enabled: true
+    parts:
+      - { type: PARTICLE, particle: END_ROD, count: 20, spread: 0.7, speed: 0.05, duration: 60, frequency: 5, location: PLAYER, height: 1.5 }
+      - { type: LIGHTNING, location: PLAYER }
+  defeat:
+    enabled: true
+    parts:
+      - { type: PARTICLE, particle: LAVA, count: 15, spread: 0.5, speed: 0.0, location: PLAYER, height: 1.0 }

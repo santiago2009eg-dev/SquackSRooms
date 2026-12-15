@@ -1,0 +1,9 @@
+team-select-timeout: 30   # segundos para elegir equipo antes de ser expulsado de la room (0 = sin limite)
+friendly-fire: false
+glow:
+  enabled: true           # requiere ProtocolLib
+teams:
+  red:  { name: "Rojo", color: "&c" }
+  blue: { name: "Azul", color: "&9" }
+# Zonas por equipo de cada room (se rellena con /sqrooms setteamzone)
+zones: {}

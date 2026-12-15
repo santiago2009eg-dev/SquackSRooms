@@ -1,0 +1,26 @@
+name: SquackSRooms
+version: '${project.version}'
+main: com.squacks.rooms.SquackSRooms
+api-version: '1.20'
+author: SquackS Studio
+description: Duelos 1v1, 2v2, 3v3 y 4v4 con rooms, equipos, jaulas automaticas y brillo por equipo.
+softdepend: [ProtocolLib]
+commands:
+  retar:
+    description: Reta a otro jugador a un duelo 1vs1
+    usage: /retar <jugador|aceptar|rechazar>
+    aliases: [reto]
+  sqrooms:
+    description: Comando principal de SquackSRooms
+    usage: /sqrooms help
+    aliases: [sqr]
+permissions:
+  squackrooms.play:
+    description: Permite jugar duelos y entrar a rooms
+    default: true
+  squackrooms.admin:
+    description: Administracion de SquackSRooms
+    default: op
+  squackrooms.bypass:
+    description: Ignora restricciones de comandos dentro de una partida
+    default: op
